@@ -29,7 +29,7 @@ RUN apk add --update --no-cache ca-certificates
 ##    docker build --no-cache --target gcloud -t vela-kubernetes:gcloud .    ##
 #############################################################################
 
-FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:587.0.0-alpine@sha256:7002c0b3cec597224a6a483d390f8b71c0a10a9281d7c54335145754b2507e80 as gcloud
+FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:594.0.1-alpine@sha256:f33bd5b0a734c5728b84172a8b6d84a669b25629a7a4d782c24c57b494870334 as gcloud
 RUN gcloud components install gke-gcloud-auth-plugin
 
 ##############################################################
